@@ -1,25 +1,21 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-11-30 20:44:48`
+Last Updated (UTC): `2026-12-02 05:19:15`
 Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
 
 ### Latest Aluminum Price Data
-- LME Aluminium Cash-Settlement: `$2,983.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-11-27 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
+- LME Aluminium Cash-Settlement: `$2,905.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-01 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
   - Status: Latest published LME aluminium cash settlement from Westmetall.
-- Monthly Average Cash-Settlement: `$3,106.79/t` | Symbol: `LME Al Cash Avg` | Ref Date: November 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
+- Monthly Average Cash-Settlement: `$2,905.00/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from GNews)
-- Best Stocks To Buy: What Global Brokerages Say About Siemens Energy, Tata Steel And Other Shares | Source: News18 | Published: 2026-11-30T08:11:52Z [Link](https://www.news18.com/business/markets/best-stocks-to-buy-what-global-brokerages-say-about-siemens-energy-tata-steel-and-other-shares-shil-ws-el-10446452.html)
-- Nalco fined ₹12.6 lakh by BSE and NSE for SEBI LODR non-compliance | Source: scanx.trade | Published: 2026-11-30T06:38:22Z [Link](https://scanx.trade/stock-market-news/companies/nalco-fined-12-6-lakh-bse-nse-sebi-lodr-non-compliance/57566290)
-- Craftsman Automation shares gain after EATA acquisition; Goldman Sachs sees potential synergies | Source: CNBC TV18 | Published: 2026-11-30T06:13:29Z [Link](https://www.cnbctv18.com/market/craftsman-automation-share-price-gains-eata-acquisition-goldman-sachs-sees-potential-synergies-20044225.htm)
-- Why have Rio Tinto shares just been upgraded to a buy? | Source: The Motley Fool Australia | Published: 2026-11-30T02:48:09Z [Link](https://www.fool.com.au/2026/11/30/why-have-rio-tinto-shares-just-been-upgraded-to-a-buy/)
-- Smelter jobs at Port Pirie and Hobart at risk as Trafigura asks for billions of dollars | Source: ABC (Australian Broadcasting Corporation) | Published: 2026-11-29T18:57:03Z [Link](https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926)
-- From Custom Pieces to Large Structures, Metal Takes Shape | Source: TechBullion | Published: 2026-11-29T18:11:08Z [Link](https://techbullion.com/from-custom-pieces-to-large-structures-metal-takes-shape/)
-- US jobs data, OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting | Source: Moneycontrol | Published: 2026-11-29T12:27:58Z [Link](https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html)
-- Pakistan Wants Duty-Free Access To Chinese Market To Fix $19.6 Billion Trade Gap: What Is Islamabad Asking For? | Source: News18 | Published: 2026-11-28T11:18:56Z [Link](https://www.news18.com/world/pakistan-wants-duty-free-access-to-chinese-market-to-fix-19-6-billion-trade-gap-what-is-islamabad-asking-for-10444789.html)
-- Mishra Dhatu Nigam fined ₹10.86 lakh each by BSE and NSE | Source: scanx.trade | Published: 2026-11-28T08:28:23Z [Link](https://scanx.trade/stock-market-news/companies/mishra-dhatu-nigam-fined-10-86-lakh-each-bse-nse/57400095)
-- Triumph Street Triple 798 Moto2 Edition Unveiled With More Power, Less Weight | Source: NDTV.com | Published: 2026-11-28T08:10:45Z [Link](https://www.ndtv.com/auto/triumph-street-triple-798-moto2-edition-unveiled-with-more-power-less-weight-12388336)
-- 'Best suitcase in the world' that's 'like the Tardis' is £48 off | Source: Daily Express | Published: 2026-11-28T05:33:00Z [Link](https://www.express.co.uk/life-style/property/2269251/best-suitcase-world-black-friday-sale)
-- Inside Scottish Government's court battle with Sanjeev Gupta | Source: The Herald | Published: 2026-11-28T05:00:00Z [Link](https://www.heraldscotland.com/news/26770832.inside-scottish-governments-court-battle-sanjeev-gupta/)
+- I’d take Quince’s $149 suitcase over a $1,550 Rimowa | Source: New York Post | Published: 2026-12-01T17:03:49Z [Link](https://nypost.com/2026/12/01/shopping/travel-tuesday-id-take-quinces-149-suitcase-over-a-1550-rimowa/)
+- Why are people putting aluminium foil balls in the freezer? What is this unusual trick supposed to do? | Source: The Economic Times | Published: 2026-12-01T15:12:00Z [Link](https://economictimes.indiatimes.com/lifestyle/human-interest/why-are-people-putting-aluminium-foil-balls-in-the-freezer-what-is-this-unusual-trick-supposed-to-do/articleshow/136335877.cms)
+- Search Minerals Announces Letter to Shareholders | Source: The Expositor | Published: 2026-12-01T14:49:13Z [Link](https://www.brantfordexpositor.ca/press-releases/newsfile/search-minerals-announces-letter-to-shareholders/)
+- Shiny side up or down? The aluminium foil argument every kitchen has, and what really happens to your food when you wrap it the 'wrong' way round | Source: Times of India | Published: 2026-12-01T13:30:00Z [Link](https://timesofindia.indiatimes.com/life-style/food-news/shiny-side-up-or-down-the-aluminium-foil-argument-every-kitchen-has-and-what-really-happens-to-your-food-when-you-wrap-it-the-wrong-way-round/articleshow/136275377.cms)
+- Dell XPS 13 (2026) review: The everyday XPS | Source: Times of India | Published: 2026-12-01T12:19:00Z [Link](https://timesofindia.indiatimes.com/technology/reviews/dell-xps-13-2026-review-the-everyday-xps/articleshow/136330348.cms)
+- EGA restarts first Al Taweelah potline as smelter restoration reaches 75% | Source: The National | Published: 2026-12-01T07:38:10Z [Link](https://www.thenationalnews.com/business/economy/2026/12/01/ega-restarts-first-al-taweelah-potline-as-smelter-restoration-reaches-75/)
+- Google Pixel Watch 5 Review: Smarter, faster, better | Source: Times of India | Published: 2026-12-01T06:55:00Z [Link](https://timesofindia.indiatimes.com/technology/reviews/google-pixel-watch-5-review-smarter-faster-better/articleshow/136317266.cms)
+- China Is Quietly Going Bust... Here Are 5 Ways It Could Hit America | Source: ZeroHedge | Published: 2026-12-01T05:00:00Z [Link](https://www.zerohedge.com/geopolitical/china-quietly-going-bust-here-are-5-ways-it-could-hit-america)
