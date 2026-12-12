@@ -1,20 +1,25 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-12-11 01:00:23`
+Last Updated (UTC): `2026-12-12 01:04:02`
 Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
 
 ### Latest Aluminum Price Data
-- LME Aluminium Cash-Settlement: `$3,080.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-10 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
+- LME Aluminium Cash-Settlement: `$2,975.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-11 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
   - Status: Latest published LME aluminium cash settlement from Westmetall.
-- Monthly Average Cash-Settlement: `$2,967.94/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
+- Monthly Average Cash-Settlement: `$2,968.72/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from GNews)
+- Sensex Settles 765 Points Higher, Nifty Closes Above 25,900 As Banking Stocks Fuel Market Recovery | Source: Free Press Journal | Published: 2026-12-11T10:43:08Z [Link](https://www.freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery)
+- Turkey and South Africa explore steel trade and metallurgical investment opportunities | Source: SteelOrbis | Published: 2026-12-11T09:30:59Z [Link](https://www.steelorbis.com/steel-news/latest-news/turkey-and-south-africa-explore-steel-trade-and-metallurgical-investment-opportunities-1497306.htm)
+- Foxconn boss warned this phone part is toughest to make, but India has done it | Source: India Today | Published: 2026-12-11T07:49:07Z [Link](https://www.indiatoday.in/technology/news/story/foxconn-boss-warned-this-phone-part-is-toughest-to-make-but-india-has-done-it-3059021-2026-12-11)
+- Vaishnaw explains intricate mechanics of mobile phone chassis, highlights India's growing electronics manufacturing ecosystem | Source: Lokmat Times | Published: 2026-12-11T07:29:45Z [Link](https://www.lokmattimes.com/national/vaishnaw-explains-intricate-mechanics-of-mobile-phone-chassis-highlights-indias-growing-electronics-manufacturing-ecosystem-a001-w01/)
+- India now making precision manufacturing: Ashwini Vaishnaw shows how India is manufacturing complex electronics | Source: The Economic Times | Published: 2026-12-11T03:59:00Z [Link](https://economictimes.indiatimes.com/news/new-updates/india-now-making-precision-manufacturing-ashwini-vaishnaw-shows-how-india-is-manufacturing-complex-electronic-items/articleshow/136641734.cms)
+- NASA's space station research advances future moon, Mars infrastructure | Source: Phys.org | Published: 2026-12-11T03:20:01Z [Link](https://phys.org/news/2026-12-nasa-space-station-advances-future.html)
+- Why Airbus Is Building A350s Faster Than Airlines Can Actually Take Them | Source: Simple Flying | Published: 2026-12-10T22:30:18Z [Link](https://simpleflying.com/airbus-a350-production-deliveries-analysis/)
+- Ashwini Vaishnaw shows what India has mastered: Making intricate smartphone parts even Foxconn's chairman called 'most difficult' to manufacture | Source: The Economic Times | Published: 2026-12-10T17:25:13Z [Link](https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-shows-what-india-has-mastered-making-intricate-smartphone-parts-even-foxconns-chairman-called-most-difficult-to-manufacture/articleshow/136632289.cms)
+- Texmaco Rail forms step-down subsidiary in South Africa for African expansion | Source: scanx.trade | Published: 2026-12-10T16:33:53Z [Link](https://scanx.trade/stock-market-news/companies/texmaco-rail-incorporates-south-africa-subsidiary-african-expansion/58465669)
+- 9 Foldable Finds From Bass Pro Shop That Are Great For Camping Trips | Source: SlashGear | Published: 2026-12-10T14:30:00Z [Link](https://www.slashgear.com/2335798/foldable-finds-from-bass-pro-shop-great-for-camping-trips/)
+- UPSC Key: Ganga Water Treaty, Greenfield Projects and UN Secretary-General | Source: The Indian Express | Published: 2026-12-10T13:57:45Z [Link](https://indianexpress.com/article/upsc-current-affairs/upsc-key-ganga-water-treaty-greenfield-projects-and-un-secretary-general-11000288/)
 - 'Rajasthan's greatest strength lies in its people': Vedanta's Anil Agarwal unveils ₹80,000 cr plan for state | Source: Business Today | Published: 2026-12-10T12:30:21Z [Link](https://www.businesstoday.in/latest/corporate/story/rajasthans-greatest-strength-lies-in-its-people-vedantas-anil-agarwal-unveils-rs80000-cr-plan-for-state-572445-2026-12-10)
-- Falco Horne 5: A Project That Maximizes the Economic Value of Québec's Electricity | Source: The Expositor | Published: 2026-12-10T11:38:06Z [Link](https://www.brantfordexpositor.ca/press-releases/globe-newswire/falco-horne-5-a-project-that-maximizes-the-economic-value-of-quebecs-electricity/)
-- Grasim to Astral: Morgan Stanley’s top materials picks with 10% to 38% upside potential | Source: The Financial Express | Published: 2026-12-10T10:00:38Z [Link](https://www.financialexpress.com/market/grasim-to-astral-morgan-stanleys-top-materials-picks-with-10-to-38-upside-potential-4406499/)
-- India must ride the aluminium wave, not be swept away by it | Source: Hindustan Times | Published: 2026-12-10T09:39:07Z [Link](https://www.hindustantimes.com/ht-insight/economy/india-must-ride-the-aluminium-wave-not-be-swept-away-by-it-101796895064296.html)
-- NALCO targets 3.3 million tonne of alumina output next year as refinery expansion ramps up: CMD | Source: CNBC TV18 | Published: 2026-12-10T07:16:42Z [Link](https://www.cnbctv18.com/business/companies/nalco-alumina-production-target-refinery-expansion-dividend-cmd-20052048.htm)
-- Hindalco Subsidiary Novelis Enters $290.8 Million Bond Agreement | Source: scanx.trade | Published: 2026-12-10T04:28:40Z [Link](https://scanx.trade/stock-market-news/companies/hindalco-subsidiary-novelis-enters-agreement-290-8-million-bonds/58422448)
-- 2026 Christmas gift guide for every personality | Source: The Straits Times | Published: 2026-12-10T00:35:00Z [Link](https://www.straitstimes.com/life/style/last-minute-xmas-gift-guide-something-for-everyone-on-your-list)
