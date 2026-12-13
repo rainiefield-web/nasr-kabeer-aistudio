@@ -1,5 +1,5 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-12-12 23:37:53`
+Last Updated (UTC): `2026-12-13 23:26:05`
 Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
@@ -11,6 +11,7 @@ Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from GNews)
+- BT MindRush 2026: Hindalco MD sees decade long metals boom as AI, electrification drive demand | Source: Business Today | Published: 2026-12-12T13:47:28Z [Link](https://www.businesstoday.in/mindrush-2026/story/bt-mindrush-2026-hindalco-md-sees-decade-long-metals-boom-as-ai-electrification-drive-demand-572880-2026-12-12)
 - Europe’s Carbon Border Is Coming For Small Workshops: Assam Can Help The Northeast Get Ready | Source: Outlook India | Published: 2026-12-12T08:30:48Z [Link](https://www.outlookindia.com/announcements/news-media-wire/opinion-europes-carbon-border-is-coming-for-small-workshops-assam-can-help-the-northeast-get-ready-sundeep-nayak)
 - Century Extrusions starts new press at Kharagpur, adds 9,000 MT capacity | Source: scanx.trade | Published: 2026-12-12T08:11:34Z [Link](https://scanx.trade/stock-market-news/companies/century-extrusions-starts-new-press-kharagpur-adds-9-000-mt-capacity/58607905)
 - Sovereign wealth funds in Miami spotlight as 'deal-driven diplomacy' put to the test | Source: The National | Published: 2026-12-12T04:00:00Z [Link](https://www.thenationalnews.com/news/us/2026/12/12/g20-investment-summit-i20/)
@@ -22,4 +23,3 @@ Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 - Turkey and South Africa explore steel trade and metallurgical investment opportunities | Source: SteelOrbis | Published: 2026-12-11T09:30:59Z [Link](https://www.steelorbis.com/steel-news/latest-news/turkey-and-south-africa-explore-steel-trade-and-metallurgical-investment-opportunities-1497306.htm)
 - Foxconn boss warned this phone part is toughest to make, but India has done it | Source: India Today | Published: 2026-12-11T07:49:07Z [Link](https://www.indiatoday.in/technology/news/story/foxconn-boss-warned-this-phone-part-is-toughest-to-make-but-india-has-done-it-3059021-2026-12-11)
 - Vaishnaw explains intricate mechanics of mobile phone chassis, highlights India's growing electronics manufacturing ecosystem | Source: Lokmat Times | Published: 2026-12-11T07:29:45Z [Link](https://www.lokmattimes.com/national/vaishnaw-explains-intricate-mechanics-of-mobile-phone-chassis-highlights-indias-growing-electronics-manufacturing-ecosystem-a001-w01/)
-- India now making precision manufacturing: Ashwini Vaishnaw shows how India is manufacturing complex electronics | Source: The Economic Times | Published: 2026-12-11T03:59:00Z [Link](https://economictimes.indiatimes.com/news/new-updates/india-now-making-precision-manufacturing-ashwini-vaishnaw-shows-how-india-is-manufacturing-complex-electronic-items/articleshow/136641734.cms)
