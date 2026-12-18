@@ -1,28 +1,27 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-12-17 14:49:23`
+Last Updated (UTC): `2026-12-18 14:38:22`
 Data Status: Price=OK | NewsAPI=OK | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
 
 ### Latest Aluminum Price Data
-- LME Aluminium Cash-Settlement: `$2,925.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-16 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
+- LME Aluminium Cash-Settlement: `$2,872.50/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-17 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
   - Status: Latest published LME aluminium cash settlement from Westmetall.
-- Monthly Average Cash-Settlement: `$2,957.04/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
+- Monthly Average Cash-Settlement: `$2,950.54/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from NewsAPI)
-- India’s top aluminum maker tells court refinery is low on ore | Source: Bloomberg | Published: 2026-12-14T16:16:30Z [Link](https://www.bloomberg.com/news/articles/2026-12-14/india-s-top-aluminum-maker-tells-court-refinery-is-low-on-ore)
+- Vedanta in talks with Odisha for fresh bauxite supplies at current rates | Source: Business Standard | Published: 2026-12-17T14:05:55Z [Link](https://www.business-standard.com/companies/news/vedanta-in-talks-with-odisha-for-fresh-bauxite-supplies-at-current-rates-126121701163_1.html)
 
 ### Latest Headlines (from GNews)
-- Stocks to watch: Kwality Walls, Patanjali, Dodla Dairy, HG Infra & more | Source: Business Standard | Published: 2026-12-17T02:33:26Z [Link](https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html)
-- Stocks to Watch: Hindalco, Nippon Life, Jio Financial, Atlanta Electricals, Unichem Lab | Source: The Hindu Business Line | Published: 2026-12-17T01:57:27Z [Link](https://www.thehindubusinessline.com/markets/stock-markets/stocks-to-watch-hindalco-nippon-life-jio-financial-atlanta-electricals-unichem-lab/article71825417.ece)
-- Top stocks to watch today: Jio Financial, Hindalco, Maruti Suzuki shares in focus on Thursday, Dec 17 | Source: Livemint | Published: 2026-12-17T01:54:36Z [Link](https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-hindalco-maruti-suzuki-shares-in-focus-on-thursday-dec-17-full-list-here-11797471172790.html)
-- Stocks to Watch Today: Honasa Consumer, Apar Industries, Grasim, Hindalco, Social Worth Tech, Lalbaba Engineering, Unichem Labs, Sudeep Pharma, InCred in focus on 17 December | Source: Moneycontrol | Published: 2026-12-17T01:29:21Z [Link](https://www.moneycontrol.com/news/business/markets/stocks-to-watch-today-honasa-consumer-apar-industries-grasim-hindalco-social-worth-tech-lalbaba-engineering-unichem-labs-sudeep-pharma-incred-in-focus-on-17-december-14105699.html)
-- Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma | Source: The Economic Times | Published: 2026-12-17T00:30:00Z [Link](https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-jio-financial-services-hindalco-maruti-suzuki-patanjali-foods-and-sudeep-pharma/articleshow/136799673.cms)
-- Hindalco, Rio Tinto sign agreement to expand aluminium smelting capacity in MP plant | Source: Moneycontrol | Published: 2026-12-16T17:21:37Z [Link](https://www.moneycontrol.com/news/business/hindalco-rio-tinto-sign-agreement-to-expand-aluminium-smelting-capacity-in-mp-plant-14105634.html)
-- Pixel Buds Pro 2, Galaxy Buds 4 Pro, Echo Show 16, more | Source: 9to5Google | Published: 2026-12-16T17:02:18Z [Link](https://9to5google.com/2026/12/16/deals-pixel-buds-pro-2-galaxy-buds-4-pro-echo-show-16/)
-- Hindalco, Rio Tinto join hands to boost aluminium smelting capacity | Source: News18 | Published: 2026-12-16T15:45:09Z [Link](https://www.news18.com/agency-feeds/hindalco-rio-tinto-join-hands-to-boost-aluminium-smelting-capacity-10470616.html)
-- Hindalco Industries, Rio Tinto sign pact to expand aluminium smelting capacity in MP plant | Source: The Hindu Business Line | Published: 2026-12-16T14:59:49Z [Link](https://www.thehindubusinessline.com/companies/hindalco-industries-rio-tinto-sign-pact-to-expand-aluminium-smelting-capacity-in-mp-plant/article71822866.ece)
-- British-Australian mining giant Rio Tinto, Hindalco join hands for aluminum smelter plant | Source: ThePrint | Published: 2026-12-16T13:12:26Z [Link](https://theprint.in/economy/british-australian-mining-giant-rio-tinto-hindalco-join-hands-for-aluminum-smelter-plant/3128443/)
-- Hindalco, Rio Tinto explore joint venture to expand aluminium smelting capacity at Mahan plant | Source: The Economic Times | Published: 2026-12-16T11:31:51Z [Link](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/hindalco-rio-tinto-explore-joint-venture-to-expand-aluminium-smelting-capacity-at-mahan-plant/articleshow/136788544.cms)
-- Water and Wastewater Treatment Equipment Market worth $98.05 billion by 2031 - Exclusive Report by MarketsandMarkets™ | Source: PR Newswire UK | Published: 2026-12-16T11:30:00Z [Link](https://www.prnewswire.co.uk/news-releases/water-and-wastewater-treatment-equipment-market-worth-98-05-billion-by-2031---exclusive-report-by-marketsandmarkets-302968755.html)
+- Modi has delivered. The onus now is on the states and India Inc | Source: Moneycontrol | Published: 2026-12-18T01:34:10Z [Link](https://www.moneycontrol.com/news/opinion/modi-has-delivered-the-onus-now-is-on-the-states-and-india-inc-14106556.html)
+- Stock Market Today Updates: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer | Source: The Hindu Business Line | Published: 2026-12-18T01:17:37Z [Link](https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-18th-december-2026/article71829641.ece)
+- Stock Picks Today: NSE, SBI, BSE, Nykaa, IndusInd Bank And More On Brokerages' Radar | Source: NDTV Profit | Published: 2026-12-18T01:17:07Z [Link](https://www.ndtvprofit.com/markets/stock-picks-today-nse-sbi-nykaa-tata-capital-indusind-bank-hindalco-kotak-mahindra-bank-supreme-industries-rbl-bank-yes-bank-bonfiglioli-transmissions-12480711)
+- Brooks, Shark, Summer Fridays and More | Source: NBC News | Published: 2026-12-17T20:50:00Z [Link](https://www.nbcnews.com/select/shopping/best-new-products-december-2026-rcna615143)
+- 2026 BMW X5 review: Long-term conclusion | Source: PerthNow | Published: 2026-12-17T19:36:21Z [Link](https://www.perthnow.com.au/lifestyle/motoring/2026-bmw-x5-review-long-term-conclusion-c-23315287)
+- Google Fitbit Air, Fitbit Edge, Belkin Dock, Kindle, more | Source: 9to5Google | Published: 2026-12-17T16:43:31Z [Link](https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/)
+- Scandium Canada Reports 51.5 Mt of Measured + Indicated Resources at Crater Lake, More Than Triple the 2025 Estimate | Source: The London Free Press | Published: 2026-12-17T14:17:14Z [Link](https://lfpress.com/press-releases/newsfile/scandium-canada-reports-51-5-mt-of-measured-indicated-resources-at-crater-lake-more-than-triple-the-2025-estimate/)
+- Today only: All-new aluminum Kindle at lowest price ever w/ holiday delivery | Source: 9to5Toys | Published: 2026-12-17T13:30:36Z [Link](https://9to5toys.com/2026/12/17/today-new-aluminum-kindle-lowest-price-holiday-delivery/)
+- LEVEL8 Makes Room for Holiday Packing With Front-Opening Carry-On | Source: The Manila Times | Published: 2026-12-17T13:11:09Z [Link](https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/level8-makes-room-for-holiday-packing-with-front-opening-carry-on/2493499)
+- Best snowshoes for beginners | Source: Chicago Tribune | Published: 2026-12-17T12:44:11Z [Link](https://www.chicagotribune.com/2026/12/17/best-snowshoes-for-beginners/)
+- International Exhibition and Conference on Materials Engineering Technology and Heat Treatment Show Opened in Navi Mumbai on 16 December 2026 | Source: The Tribune | Published: 2026-12-17T12:04:34Z [Link](https://www.tribuneindia.com/news/business/met-hts-2026-international-exhibition-and-conference-on-materials-engineering-technology-and-heat-treatment-show-opened-in-navi-mumbai-on-16-december-2026-2-2/)
