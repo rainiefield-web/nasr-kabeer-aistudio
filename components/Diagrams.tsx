@@ -370,6 +370,7 @@ export const ProductionProcessFlow: React.FC<DiagramProps> = ({ lang, title, des
                                             index={idx}
                                             total={steps.length}
                                             progress={scrollYProgress}
+                                            isRTL={isRTL}
                                         />
                                     ))}
                                 </div>
