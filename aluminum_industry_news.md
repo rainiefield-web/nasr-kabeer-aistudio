@@ -1,25 +1,25 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-12-21 17:29:57`
+Last Updated (UTC): `2026-12-22 15:30:09`
 Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
 
 ### Latest Aluminum Price Data
-- LME Aluminium Cash-Settlement: `$2,925.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-18 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
+- LME Aluminium Cash-Settlement: `$2,895.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-21 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
   - Status: Latest published LME aluminium cash settlement from Westmetall.
 - Monthly Average Cash-Settlement: `$2,945.13/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from GNews)
+- 10 Christmas brunch recipes for a festive and relaxed holiday | Source: Anchorage Daily News | Published: 2026-12-22T00:33:58Z [Link](https://www.adn.com/alaska-life/food-drink/2026/12/21/10-christmas-brunch-recipes-for-a-festive-and-relaxed-holiday/)
+- China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons | Source: OilPrice | Published: 2026-12-22T00:00:00Z [Link](https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html)
+- 2 ASX stocks recommended to buy (including Qantas): Experts | Source: The Motley Fool Australia | Published: 2026-12-21T21:00:00Z [Link](https://www.fool.com.au/2026/12/22/2-asx-stocks-recommended-to-buy-including-qantas-experts/)
+- Australia forecasts 25% drop in iron ore export value to $50 billion by 2031 | Source: EUROPE SAYS | Published: 2026-12-21T16:01:11Z [Link](https://www.europesays.com/3458843/)
+- India's SMEL to invest $19 million to construct pipe-making and cold rolling facilities | Source: SteelOrbis | Published: 2026-12-21T13:44:19Z [Link](https://www.steelorbis.com/steel-news/latest-news/indias-smel-to-invest-19-million-to-construct-pipe-making-and-cold-rolling-facilities-1499514.htm)
+- Amazon Device Holiday Deals up to 60% off: Echo, Android Tablets, Fire TV, Bee AI, more from $18 | Source: 9to5Toys | Published: 2026-12-21T08:29:00Z [Link](https://9to5toys.com/2026/12/21/amazon-holiday-deals-echo-ai-fire-tablet/)
 - Iron ore glut, weaker China demand to hit Australia's export earnings by 2031 | Source: Firstpost | Published: 2026-12-21T04:21:15Z [Link](https://www.firstpost.com/business/australia-iron-ore-export-earnings-china-demand-supply-14067994.html)
 - KLEVV CRAS V RGB 32 GB DDR5-6000 CL28 Memory Review: Exceptional Quality | Source: Wccftech | Published: 2026-12-21T04:20:14Z [Link](https://wccftech.com/review/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review/)
 - Every Cushion In America's Food Supply Chain Is Thinning At Once | Source: ZeroHedge | Published: 2026-12-21T01:30:00Z [Link](https://www.zerohedge.com/markets/every-cushion-americas-food-supply-chain-thinning-once)
 - Oura Ring 5 vs. Oura Ring 4: This Is the One You Should Buy | Source: CNET | Published: 2026-12-20T09:39:13Z [Link](https://www.cnet.com/health/fitness/oura-ring-5-vs-oura-ring-4/)
 - Balco adds second billet casting line, joins top aluminium billet producers outside China | Source: The New Indian Express | Published: 2026-12-19T13:08:27Z [Link](https://www.newindianexpress.com/india/2026/Dec/19/balco-adds-second-billet-casting-line-joins-top-aluminium-billet-producers-outside-china)
 - Vedanta Aluminium Adds Capacity To Become Largest Outside China | Source: Deccan Chronicle | Published: 2026-12-19T08:05:15Z [Link](https://www.deccanchronicle.com/business/companies/vedanta-aluminium-adds-capacity-to-become-largest-outside-china-2015487)
-- Pixel Watch 5, Best Buy Last-Minute Doorbuster sale, more | Source: 9to5Google | Published: 2026-12-18T16:52:35Z [Link](https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/)
-- Hindalco, FIAT India, Suzlon Energy Among Top Honorees at Frost & Sullivan's 2026 India Manufacturing Excellence Awards and Sustainability 4.0 Awards | Source: PR Newswire UK | Published: 2026-12-18T15:45:00Z [Link](https://www.prnewswire.co.uk/news-releases/hindalco-fiat-india-suzlon-energy-among-top-honorees-at-frost--sullivans-2026-india-manufacturing-excellence-awards-and-sustainability-4-0-awards-302971753.html)
-- Balco commissions 2.64 LTPA of aluminium billet capacity | Source: The Hindu Business Line | Published: 2026-12-18T14:46:00Z [Link](https://www.thehindubusinessline.com/companies/balco-commissions-264-ltpa-of-aluminium-billet-capacity/article71831012.ece)
-- Aughinish Alumina posts pretax loss of €56m | Source: The Irish Times | Published: 2026-12-18T14:25:43Z [Link](https://www.irishtimes.com/business/2026/12/18/aughinish-alumina-posts-pretax-loss-of-56m/)
-- Can metals market's fading AI trade rally? | Source: CNBC | Published: 2026-12-18T14:16:19Z [Link](https://www.cnbc.com/2026/12/18/copper-price-forecast.html)
-- VAML Strengthens India’s Global Aluminium Leadership With Expanded Billet Manufacturing Capacity At BALCO | Source: Outlook Business | Published: 2026-12-18T13:43:19Z [Link](https://www.outlookbusiness.com/spotlight/news-wire/vaml-strengthens-indias-global-aluminium-leadership-with-expanded-billet-manufacturing-capacity-at-balco)
