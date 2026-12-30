@@ -1,24 +1,24 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-12-29 16:09:59`
+Last Updated (UTC): `2026-12-30 15:50:11`
 Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
 
 ### Latest Aluminum Price Data
-- LME Aluminium Cash-Settlement: `$2,657.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-24 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
+- LME Aluminium Cash-Settlement: `$2,560.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-29 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
   - Status: Latest published LME aluminium cash settlement from Westmetall.
-- Monthly Average Cash-Settlement: `$2,891.79/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
+- Monthly Average Cash-Settlement: `$2,874.10/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from GNews)
-- Gold, silver, copper, aluminium, precious metals hit multi | Source: The Economic Times | Published: 2026-12-29T03:54:50Z [Link](https://economictimes.indiatimes.com/markets/commodities/news/gold-silver-copper-aluminium-precious-metals-hit-multi-year-lows-whats-in-store-for-2027/articleshow/137126978.cms)
-- Nifty Indices Rejig: Divis Labs, Indian Hotels may see highest inflows; BSE, Hindalco face outflows | Source: Business Today | Published: 2026-12-29T03:01:24Z [Link](https://www.businesstoday.in/markets/stocks/story/nifty-indices-rejig-divis-labs-indian-hotels-may-see-highest-inflows-bse-hindalco-face-outflows-576066-2026-12-29)
-- Odisha takes a Rs 5L crore industrial leap, from mines to microchips, in 2026 | Source: The New Indian Express | Published: 2026-12-29T02:12:39Z [Link](https://www.newindianexpress.com/states/odisha/2026/Dec/29/odisha-takes-a-rs-5l-crore-industrial-leap-from-mines-to-microchips-in-2026)
-- Gold Rate in Bangalore Today | Source: The Economic Times | Published: 2026-12-29T00:00:00Z [Link](https://economictimes.indiatimes.com/markets/gold-rate-in-bangalore-today)
-- Gold Rate in Mumbai Today | Source: The Economic Times | Published: 2026-12-29T00:00:00Z [Link](https://economictimes.indiatimes.com/markets/gold-rate-in-mumbai-today)
-- Recipes: 4 delicious dishes you can make with lean ground turkey | Source: Santa Ana Orange County Register | Published: 2026-12-28T18:04:25Z [Link](https://www.ocregister.com/2026/12/28/recipes-4-delicious-dishes-you-can-make-with-lean-ground-turkey/)
-- More than 70% of the rare earth elements in aluminum refinery waste may be recoverable | Source: Phys.org | Published: 2026-12-28T15:20:02Z [Link](https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html)
-- Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML | Source: Business Standard | Published: 2026-12-28T05:43:02Z [Link](https://www.business-standard.com/markets/news/aluminium-prices-nearing-bottom-ab-capital-sees-upside-in-nalco-vaml-126122800263_1.html)
-- 177.5mm cranks, Dura-Ace singlespeed, 23mm tyres and BMX brake levers - Building old bikes is so much cheaper and easier | Source: Cyclingnews | Published: 2026-12-27T09:00:00Z [Link](https://www.cyclingnews.com/cycling-tech-components/177-5mm-cranks-dura-ace-singlespeed-23mm-tyres-and-bmx-brake-levers-building-old-bikes-is-so-much-cheaper-and-easier/)
-- Prepare for Your 2027 Travel With Away’s Archive Sale | Source: New York Magazine | Published: 2026-12-26T19:52:11Z [Link](https://nymag.com/strategist/article/best-away-archive-sale-deals-december-2026.html)
-- Corporate America Keeps Raising Prices-and Customers Are Paying | Source: Hindustan Times | Published: 2026-12-26T07:05:17Z [Link](https://www.hindustantimes.com/world-news/corporate-america-keeps-raising-prices-and-customers-are-paying-101798268682498.html)
+- Gold Rate in Bangalore Today | Source: The Economic Times | Published: 2026-12-30T00:00:00Z [Link](https://economictimes.indiatimes.com/markets/gold-rate-in-bangalore-today)
+- Red Mud May Offer a Source of Rare Earths, but Industrial Use Remains Unproven | Source: EUROPE SAYS | Published: 2026-12-29T20:21:06Z [Link](https://www.europesays.com/3476820/)
+- Breaking down cost, durability, and real-world performance for homeowners | Source: TechBullion | Published: 2026-12-29T14:30:42Z [Link](https://techbullion.com/breaking-down-cost-durability-and-real-world-performance-for-homeowners/)
+- Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing | Source: The Guardian | Published: 2026-12-29T13:00:54Z [Link](https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing)
+- Ford F-Series marks 50 years as top-selling pickup brand in U.S. | Source: Detroit Free Press | Published: 2026-12-29T11:04:18Z [Link](https://www.freep.com/story/money/cars/ford/2026/12/29/ford-f-series-marks-50-years-as-top-selling-pickup-brand-in-u-s/93286125007/)
+- Ford's Truck Boss Knows Not Everyone Wants a $75,000 Pickup | Source: Business Insider | Published: 2026-12-29T11:00:01Z [Link](https://www.businessinsider.com/fords-truck-boss-f-150-pickup-redesign-2026-12)
+- His father turned down a job at Ford in 1976. Now he’s defending the F-Series’ 50-year streak | Source: Fortune | Published: 2026-12-29T11:00:00Z [Link](https://fortune.com/2026/12/29/ford-f-series-50-years-best-selling-truck-hendrik-spaepen-ford-blue/)
+- Markets may scale new highs in 2027: Axis Direct bets on HDFC Bank, 8 others with up to 54% upside | Source: The Economic Times | Published: 2026-12-29T09:19:29Z [Link](https://economictimes.indiatimes.com/markets/stocks/news/markets-may-scale-new-highs-in-2027-axis-direct-bets-on-hdfc-bank-8-others-with-up-to-54-upside/articleshow/137134597.cms)
+- Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks | Source: Business Today | Published: 2026-12-29T09:12:42Z [Link](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29)
+- Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed | Source: Livemint | Published: 2026-12-29T07:34:03Z [Link](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-down-nearly-20-in-dec-quarter-despite-sept-being-best-ever-quarter-know-why-it-crashed-11798528368942.html)
+- Treasure Trove of Rare Earth Minerals Ready to Be Unlocked From an Unexpected Source, Scientists Say | Source: ScienceAlert | Published: 2026-12-29T05:00:00Z [Link](https://www.sciencealert.com/treasure-trove-of-rare-earth-minerals-ready-to-be-unlocked-from-an-unexpected-source-scientists-say)
