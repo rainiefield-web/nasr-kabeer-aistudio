@@ -1,24 +1,25 @@
 # Aluminum Global Intelligence Report
-Last Updated (UTC): `2026-12-30 15:50:11`
+Last Updated (UTC): `2026-12-31 15:56:22`
 Data Status: Price=OK | NewsAPI=EMPTY/FAIL | GNews=OK | GoogleRSS=SKIPPED
 
 ## Global English Report
 
 ### Latest Aluminum Price Data
-- LME Aluminium Cash-Settlement: `$2,560.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-29 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
+- LME Aluminium Cash-Settlement: `$2,538.00/t` | Symbol: `LME Al Cash` | Ref Date: 2026-12-30 | Time: Cash settlement | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)
   - Status: Latest published LME aluminium cash settlement from Westmetall.
-- Monthly Average Cash-Settlement: `$2,874.10/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
+- Monthly Average Cash-Settlement: `$2,855.57/t` | Symbol: `LME Al Cash Avg` | Ref Date: December 2026 | Time: Monthly average | Source: Westmetall [Link](https://www.westmetall.com/en/markdaten.php?action=averages&field=LME_Al_cash)
   - Status: Current-year monthly average cash settlement from Westmetall.
 
 ### Latest Headlines (from GNews)
-- Gold Rate in Bangalore Today | Source: The Economic Times | Published: 2026-12-30T00:00:00Z [Link](https://economictimes.indiatimes.com/markets/gold-rate-in-bangalore-today)
-- Red Mud May Offer a Source of Rare Earths, but Industrial Use Remains Unproven | Source: EUROPE SAYS | Published: 2026-12-29T20:21:06Z [Link](https://www.europesays.com/3476820/)
-- Breaking down cost, durability, and real-world performance for homeowners | Source: TechBullion | Published: 2026-12-29T14:30:42Z [Link](https://techbullion.com/breaking-down-cost-durability-and-real-world-performance-for-homeowners/)
-- Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing | Source: The Guardian | Published: 2026-12-29T13:00:54Z [Link](https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing)
-- Ford F-Series marks 50 years as top-selling pickup brand in U.S. | Source: Detroit Free Press | Published: 2026-12-29T11:04:18Z [Link](https://www.freep.com/story/money/cars/ford/2026/12/29/ford-f-series-marks-50-years-as-top-selling-pickup-brand-in-u-s/93286125007/)
-- Ford's Truck Boss Knows Not Everyone Wants a $75,000 Pickup | Source: Business Insider | Published: 2026-12-29T11:00:01Z [Link](https://www.businessinsider.com/fords-truck-boss-f-150-pickup-redesign-2026-12)
-- His father turned down a job at Ford in 1976. Now he’s defending the F-Series’ 50-year streak | Source: Fortune | Published: 2026-12-29T11:00:00Z [Link](https://fortune.com/2026/12/29/ford-f-series-50-years-best-selling-truck-hendrik-spaepen-ford-blue/)
-- Markets may scale new highs in 2027: Axis Direct bets on HDFC Bank, 8 others with up to 54% upside | Source: The Economic Times | Published: 2026-12-29T09:19:29Z [Link](https://economictimes.indiatimes.com/markets/stocks/news/markets-may-scale-new-highs-in-2027-axis-direct-bets-on-hdfc-bank-8-others-with-up-to-54-upside/articleshow/137134597.cms)
-- Vedanta, Tata Steel, Hindalco, JSW Steel, SAIL: Check fresh price targets for top metal stocks | Source: Business Today | Published: 2026-12-29T09:12:42Z [Link](https://www.businesstoday.in/markets/trending-stocks/story/vedanta-tata-steel-hindalco-jsw-steel-sail-check-fresh-price-targets-for-top-metal-stocks-576191-2026-12-29)
-- Vedanta Aluminium Metal shares down nearly 20% in Dec quarter despite Sept being best-ever quarter - Know why it crashed | Source: Livemint | Published: 2026-12-29T07:34:03Z [Link](https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-down-nearly-20-in-dec-quarter-despite-sept-being-best-ever-quarter-know-why-it-crashed-11798528368942.html)
-- Treasure Trove of Rare Earth Minerals Ready to Be Unlocked From an Unexpected Source, Scientists Say | Source: ScienceAlert | Published: 2026-12-29T05:00:00Z [Link](https://www.sciencealert.com/treasure-trove-of-rare-earth-minerals-ready-to-be-unlocked-from-an-unexpected-source-scientists-say)
+- Andhra Pradesh government rules out bauxite mining in Scheduled Agency areas | Source: The New Indian Express | Published: 2026-12-31T03:37:39Z [Link](https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/31/andhra-pradesh-government-rules-out-bauxite-mining-in-scheduled-agency-areas)
+- Should I invest $10,000 in Paladin Energy shares today? | Source: The Motley Fool Australia | Published: 2026-12-31T00:17:27Z [Link](https://www.fool.com.au/2026/12/31/should-i-invest-10000-in-paladin-energy-shares-today/)
+- Industry body calls for removing BCD on primary aluminium | Source: The Financial Express | Published: 2026-12-30T20:26:12Z [Link](https://www.financialexpress.com/business/news/industry-body-calls-for-removing-bcd-on-primary-aluminium/4422682/)
+- Aluminum Slumps With Market Moving From Shortage to Surplus | Source: Livemint | Published: 2026-12-30T18:45:51Z [Link](https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html)
+- A year of thrills and spills leaves LME metals floored | Source: The Globe and Mail | Published: 2026-12-30T13:37:04Z [Link](https://www.theglobeandmail.com/investing/article-a-year-of-thrills-and-spills-leaves-lme-metals-floored/)
+- No permission to revive bauxite mining in Agency area, asserts Agriculture Minister Atchannaidu | Source: The Hindu | Published: 2026-12-30T13:33:26Z [Link](https://www.thehindu.com/news/national/andhra-pradesh/no-permission-to-revive-bauxite-mining-in-agency-area-asserts-agriculture-minister-atchannaidu/article71872844.ece)
+- Aluminium makers urge PM to scrap import duty, cite ₹5,600 crore burden | Source: Business Standard | Published: 2026-12-30T13:12:16Z [Link](https://www.business-standard.com/industry/news/aluminium-makers-urge-pm-to-scrap-import-duty-cite-5-600-crore-burden-126123001007_1.html)
+- Aluminium makers urges PM Modi to scrap 7.5% duty on primary aluminium, cites ₹5,600 crore cost burden | Source: The Economic Times | Published: 2026-12-30T12:11:00Z [Link](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/aluminium-makers-urges-pm-modi-to-scrap-7-5-duty-on-primary-aluminium-cites-5600-crore-cost-burden/articleshow/137169013.cms)
+- EGA restores Al Taweelah aluminium plant to full production below budget | Source: The National | Published: 2026-12-30T11:49:45Z [Link](https://www.thenationalnews.com/business/economy/2026/12/30/ega-restores-al-taweelah-complex-to-full-production-below-budget/)
+- CBI books two senior Nalco officers over alleged Rs 3.76 crore disproportionate assets | Source: The New Indian Express | Published: 2026-12-30T10:38:13Z [Link](https://www.newindianexpress.com/states/odisha/2026/Dec/30/cbi-books-two-senior-nalco-officers-over-alleged-rs-376-crore-disproportionate-assets)
+- Nifty Metal index falls for 4th day, crashes over 2%; SAIL, NALCO lead losses: Here's why | Source: Moneycontrol | Published: 2026-12-30T10:30:24Z [Link](https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html)
+- Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large | Source: pv magazine | Published: 2026-12-30T10:15:00Z [Link](https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/)
